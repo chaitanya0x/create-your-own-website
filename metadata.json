@@ -1,0 +1,6 @@
+{
+  "name": "Instant Build",
+  "description": "Instant Build creates modern, fully functional and affordable websites for businesses, startups, restaurants and entrepreneurs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
